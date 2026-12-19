@@ -1,0 +1,7 @@
+services:
+  app-frontend:
+    image: nourmagtoufn/frontend-devops:latest
+    container_name: school-frontend
+    restart: unless-stopped
+    ports:
+      - "85:85"
